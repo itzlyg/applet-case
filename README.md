@@ -12,18 +12,21 @@
 
 ### 技术栈
 
+<p>
 <img src="https://img.shields.io/badge/Java-8%20%7C%2017%20%7C%2025-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
 <img src="https://img.shields.io/badge/Spring%20Boot-2.x%20%7C%203.x%20%7C%204.x-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
 <img src="https://img.shields.io/badge/MyBatis--Plus-ORM-blue?style=flat-square" alt="MyBatis-Plus">
 <img src="https://img.shields.io/badge/Redis-Cache-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
 <img src="https://img.shields.io/badge/Redisson-Distributed%20Locks-red?style=flat-square" alt="Redisson">
-<img src="https://img.shields.io/badge/Jackson-JSON-000000?style=flat-square" alt="Jackson">
+<img src="https://img.shields.io/badge/Jackson-JSON-000000?style=flat-square&logo=jackson&logoColor=white" alt="Jackson">
 <img src="https://img.shields.io/badge/Vert.x-Event--Driven-782A90?style=flat-square" alt="Vert.x">
 <img src="https://img.shields.io/badge/Sa--Token-Authentication-1677FF?style=flat-square" alt="Sa-Token">
 <img src="https://img.shields.io/badge/Maven-Build-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven">
+</p>
 
 ### 功能与协议
 
+<p>
 <img src="https://img.shields.io/badge/MQTT-IoT%20Messaging-660066?style=flat-square" alt="MQTT">
 <img src="https://img.shields.io/badge/Modbus-Data%20Acquisition-00599C?style=flat-square" alt="Modbus">
 <img src="https://img.shields.io/badge/WebSocket-Realtime-010101?style=flat-square" alt="WebSocket">
@@ -33,9 +36,11 @@
 <img src="https://img.shields.io/badge/CSV-Data%20Processing-217346?style=flat-square" alt="CSV">
 <img src="https://img.shields.io/badge/SM2%20%2F%20SM4-国密算法-C41E3A?style=flat-square" alt="SM2 and SM4">
 <img src="https://img.shields.io/badge/AES%20%2B%20RSA-Data%20Encryption-00599C?style=flat-square" alt="AES and RSA">
+</p>
 
 ### 框架能力
 
+<p>
 <img src="https://img.shields.io/badge/Spring%20Boot%20Starter-Modular-6DB33F?style=flat-square" alt="Spring Boot Starter">
 <img src="https://img.shields.io/badge/Multi--Tenant-多租户-5C6BC0?style=flat-square" alt="Multi Tenant">
 <img src="https://img.shields.io/badge/Distributed%20Lock-分布式锁-red?style=flat-square" alt="Distributed Lock">
@@ -47,6 +52,8 @@
 <img src="https://img.shields.io/badge/Third--Party%20Login-第三方登录-1677FF?style=flat-square" alt="Third Party Login">
 <img src="https://img.shields.io/badge/Video%20Streaming-视频流推送-7952B3?style=flat-square" alt="Video Streaming">
 <img src="https://img.shields.io/badge/Monthly%20Table-按月建表-0288D1?style=flat-square" alt="Monthly Table">
+</p>
+
 
 #### 通用核心代码
 ##### 实现功能点：
