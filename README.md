@@ -54,6 +54,28 @@
 <img src="https://img.shields.io/badge/Monthly%20Table-按月建表-0288D1?style=flat-square" alt="Monthly Table">
 </p>
 
+### Maven 使用
+
+通过 Maven 引入框架模块时，使用以下坐标：
+
+- **GroupId**：`cn.sinozg.applet`
+- **ArtifactId**：需要引入的模块名称
+- **Version**：对应模块的发布版本
+
+在项目的 `pom.xml` 中添加依赖：
+
+```xml
+<dependency>
+    <groupId>cn.sinozg.applet</groupId>
+    <artifactId>模块名称</artifactId>
+    <version>版本号</version>
+</dependency>
+```
+
+可以点击下方链接，查看 Applet Framework 在 MvnRepository 上的模块及版本信息：
+
+[![MvnRepository](https://img.shields.io/badge/MvnRepository-applet-blue?style=flat-square)](https://mvnrepository.com/artifact/cn.sinozg.applet)
+
 
 #### 通用核心代码
 ##### 实现功能点：
